@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webcam Test</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Live Webcam feed
+    </h1>
+    <h2>Point your finger and wave across to draw and wave with fingers open to erase stuff</h2>
+    <label for="emoji">Choose a Emoji:</label>
+
+<select id="emoji" name="emoji">
+    <option value="" disabled selected>Select a Emoji</option>
+    <option value="❤️">❤️</option>
+    <option value="🥰">🥰</option>
+    <option value="😍">😍</option>
+    <option value="🫦">🫦</option>
+</select>
+
+<button onclick="showSelection()">Submit</button>
+
+<div class="camera-container">
+    <video id="webcam" autoplay playsinline></video>
+
+    <canvas id = "drawingCanvas"></canvas>
+    <canvas id="canvas"></canvas>
+</div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
